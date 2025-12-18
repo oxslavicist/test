@@ -1,0 +1,57 @@
+4. Try and replicate all queries, check results match
+5. Find out about oral_v1
+6. nex_det_csv_syn2015_dirty has duplicates due to theoretically unlimited number of dependents, maybe change * to ? in query #solved by selecting option to remove duplicate results
+7. How does UDPipe 'obl' translate to CQL? #they don't!
+
+1. Query for explanatory instrumental constructions in Syn2015 -- find a way to allow for reordering of to/je
+2. Query for non-ex instrumental constructions (possibly need to filter out ex examples)
+3. Most up-to-date gender script on both 1. and 2.
+4. Repeat for Syn2020 (just more data, not expecting anything different)
+
+
+
+
+
+	Sets:
+
+Copula with explanatory predicative in instrumental
+Copula with non-explanatory/identifying predicative in instrumental (control)
+
+Zero copula with explanatory 'predicative' in nominative
+Zero copula with explanatory 'predicative' in instrumental (probably spoken corpus)
+
+!To je tím X(i) where X is non-explanatory (if extant)
+!To je tím X(i) where X is ambiguous (if extant)
+
+
+	Testing in:
+
+syn2015
+syn2020 (no significant variation expected, just more data of the same type)
+syn2013
+
+oral v1
+
+online2_now
+
+	Possible variables:
+
+presence of determiner
+presence of (any number of) adjectives
+formality of register (i.e. between syn/oral)
+tense of copula (if present)
+
+	Measuring:
+
+occurrences of each gender as predicative of each construction (esp interested in animacy and number of abstract nouns)
+anything else?
+
+	Expected conclusions:
+
+1) There is a higher frequency of abstract nouns and a lower frequency of animate nouns in the predicative position of 'to je tím X(i)' constructions, where 'to' is a situation and 'X' is an explanation for said situation.
+
+2) The instrumental is obligatory in these constructions. The definite article has a high frequency relative to non-explanatory constructions of the same form, due to its explanatory power, but is not obligatory.
+
+3) An alternative construction exists: 'to to X(n)', where 'to' is a situation and 'X' an explanation for said situation. This construction differs in usage (formality of register, nature/intent of explanation) to 'to je tím X(i)' constructions, notably that it can take animate (or naturally animate) predicatives to replace 'X did Y' constructions, where X is an agent and Y is the action resulting in the situation described by 'to' in situationally equivalent 'to to X' constructions.
+
+4) The omission of the copula být is obligatory in these constructions. As a result of the lack of tense marking, this construction is always taken to refer to an event in the present past (whose effects are still felt at the moment of utterance). This construction has no non-explanatory equivalent ('to ta kočka' will always mean 'it was the cat [that did that]' and never 'that is the/that cat [that I was telling you about]'. This construction is less formal in register than 'to je tím X(i)', and the instrumental parallel construction 'to tím X(i)' even less so.
